@@ -1,0 +1,14 @@
+{
+  "name": "rvg-gateway",
+  "version": "6.0.0",
+  "description": "RVG Gateway - VLESS WebSocket proxy with admin panel",
+  "tasks": {
+    "start": "deno run --allow-net --allow-env --allow-read main.ts",
+    "dev": "deno run --allow-net --allow-env --allow-read --watch main.ts"
+  },
+  "permissions": {
+    "net": true,
+    "env": true,
+    "read": true
+  }
+}
